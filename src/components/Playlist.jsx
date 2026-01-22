@@ -24,7 +24,7 @@ const Playlist = (props) => {
         isRemoval={true} 
       />
       
-      <button className="playlist-save">SAVE TO SPOTIFY</button>
+      <button className="playlist-save" onClick={props.onSave}>SAVE TO SPOTIFY</button>
     </div>
   );
 };
