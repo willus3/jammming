@@ -89,41 +89,74 @@ button:active {
   justify-content: center;
 }
 
-/* Search Results */
-.search-results {
-  flex: 1;
-  max-width: 450px;
-  background-color: rgba(0, 0, 0, 0.3);
-  border-radius: 12px;
-  padding: 1.5rem;
+/* --- SHARED CARD STYLES --- */
+/* This makes sure both boxes look exactly the same */
+.search-results, .playlist {
+  /* Size & Layout */
+  flex: 1; 
+  max-width: 450px; 
+  min-height: 400px; 
+  
+  /* Visuals */
+  background-color: rgba(1, 12, 63, 0.7); /* The nice dark blue */
+  border: 1px solid rgba(255, 255, 255, 0.2); /* The subtle border */
+  border-radius: 10px; /* Matching rounded corners */
+  box-shadow: 0 4px 2px 2px #000000;
+  
+  /* Spacing */
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
 }
 
+/* Specific spacing for the side-by-side gap */
+.search-results {
+  margin-right: 15px;
+}
+
+.playlist {
+  margin-left: 15px;
+}
+
+/* --- INNER CONTENT STYLES --- */
+
+/* Green Headers for Results */
 .search-results h2 {
   margin-bottom: 1rem;
-  color: #1db954;
+  color: #1db954; /* Spotify Green */
 }
 
-/* Playlist */
-.playlist {
-  flex: 1;
-  max-width: 450px;
-  background-color: rgba(0, 0, 0, 0.3);
-  border-radius: 12px;
-  padding: 1.5rem;
+/* Playlist Title Input Styling */
+.playlist-name-input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  border-bottom: 1px solid #6f6f6f;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.55rem;
+  color: #fff;
+  margin-bottom: 15px;
 }
 
-.playlist h2 {
-  margin-bottom: 1rem;
-  color: #1db954;
+.playlist-name-input:focus {
+  border-bottom: 1px solid #fff;
 }
 
-.playlist button {
+/* The Save Button (Keep it Green!) */
+.playlist button.playlist-save {
   width: 100%;
   margin-top: 1rem;
   background-color: #1db954;
+  border: none;
+  padding: 10px;
+  border-radius: 20px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
 }
 
-.playlist button:hover {
+.playlist button.playlist-save:hover {
   background-color: #1ed760;
 }
 
@@ -149,3 +182,16 @@ button:active {
 .track:hover {
   background-color: rgba(255, 255, 255, 0.15);
 }
+/* Styling for the Playlist Title Input */
+.playlist-name-input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  border-bottom: 1px solid #6f6f6f;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.55rem;
+  color: #fff;
+  margin-bottom: 15px; /* Space between title and list */
+}
+

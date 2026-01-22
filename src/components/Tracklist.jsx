@@ -1,7 +1,23 @@
-function Tracklist() {
-  return (
-    <div className="tracklist">Tracklist Component</div>
-  )
-}
+import React from 'react';
+import Track from './Track';
+import '../App.css';
 
-export default Tracklist
+const Tracklist = (props) => {
+  return (
+    <div className="tracklist">
+      {props.tracks && props.tracks.map((track) => {
+        return (
+          <Track 
+            key={track.id} 
+            track={track}
+            onAdd={props.onAdd}       // Pass the Add function
+            onRemove={props.onRemove} // Pass the Remove function
+            isRemoval={props.isRemoval}
+          />
+        );
+      })}
+    </div>
+  );
+};
+
+export default Tracklist;
