@@ -1,7 +1,7 @@
 function SearchBar() {
   return (
-    <form>
-      <input />
+    <form className="search-bar">
+      <input placeholder="Search for a song..." />
       <button>Search</button>
     </form>
   )

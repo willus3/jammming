@@ -1,6 +1,6 @@
 function Track() {
   return (
-    <div>Track Component</div>
+    <div className="track">Track Component</div>
   )
 }
 

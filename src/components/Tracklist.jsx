@@ -1,6 +1,6 @@
 function Tracklist() {
   return (
-    <div>Tracklist Component</div>
+    <div className="tracklist">Tracklist Component</div>
   )
 }
 

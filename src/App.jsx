@@ -5,11 +5,13 @@ import Playlist from './components/Playlist'
 
 function App() {
   return (
-    <div>
+    <div className="app">
       <h1>Jammming</h1>
       <SearchBar />
-      <SearchResults />
-      <Playlist />
+      <div className="app-content">
+        <SearchResults />
+        <Playlist />
+      </div>
     </div>
   )
 }
